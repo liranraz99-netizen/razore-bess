@@ -1,4 +1,4 @@
-/* BESS · ייעוץ סביבתי שוטף – קבוצת רזאור · ויטל הררי. גופן Heebo מאוחסן מקומית (OFL) */
+/* רזאור · ייעוץ סביבתי שוטף – קבוצת רזאור · ויטל הררי. גופן Heebo מאוחסן מקומית (OFL) */
 @font-face{font-family:'Heebo';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/heebo-400.woff2) format('woff2')}
 @font-face{font-family:'Heebo';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/heebo-500.woff2) format('woff2')}
 @font-face{font-family:'Heebo';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/heebo-700.woff2) format('woff2')}
@@ -310,3 +310,9 @@ body{padding-bottom:84px}
 .layers .layer select{width:100%;max-width:none;padding:.6rem .7rem;border:1.5px solid #9AA8A1;border-radius:10px;font:inherit;background:#fff}
 .mt06{margin-top:.6rem}.mt1{margin-top:1rem}.mt2{margin-top:2rem}
 .mono-c{fill:var(--leaf-soft);stroke:var(--primary)}.mono-t{fill:var(--primary-dark)}
+.hero-trust{font-weight:600;margin:.7rem 0 0;color:var(--primary-dark,#154D35)}
+.hero-cta{display:flex;gap:.6rem;flex-wrap:wrap;margin:.8rem 0 0}
+@media (max-width:640px){.cookie{inset-inline:0!important;bottom:var(--qa-fab-h,0px)!important;max-width:none!important;margin:0!important;border-radius:0!important;padding:.35rem .6rem!important;font-size:.72rem!important;line-height:1.35!important;box-shadow:0 -2px 10px rgba(0,0,0,.18)!important}
+.cookie:not([hidden]){display:flex!important;align-items:center;gap:.5rem;flex-wrap:nowrap}
+.cookie p{margin:0!important;flex:1 1 auto}
+.cookie .btn,.cookie button{padding:.3rem .65rem!important;min-height:32px!important;font-size:.72rem!important;flex:none;white-space:nowrap}}
