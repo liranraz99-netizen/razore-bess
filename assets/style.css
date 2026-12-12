@@ -58,7 +58,7 @@ bdi{unicode-bidi:isolate}
 .nav-cta{background:var(--primary);color:#fff!important}
 .nav-cta:hover{background:var(--primary-dark)!important;color:#fff!important}
 .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .75rem;font:inherit;font-size:var(--text-sm);color:var(--ink);cursor:pointer}
-@media (max-width:1320px){
+@media (max-width:1180px){
   .menu-btn{display:inline-flex}
   .mainnav{display:none;position:absolute;inset-inline:0;top:100%;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow);max-height:80vh;overflow:auto}
   .mainnav.open{display:block}
